@@ -6,7 +6,7 @@ Testes automatizados da plataforma [Testa aí QA](https://projeto-front-automaca
 
 ## Como clonar
 
-Você precisa ter o [Git] instalado.
+Você precisa ter o Git instalado.
 
 1. Abra o terminal na pasta onde quer salvar o projeto
 2. Clone o repositório: `git clone https://github.com/NicholasArruda/desafio-academia-playwright.git`
